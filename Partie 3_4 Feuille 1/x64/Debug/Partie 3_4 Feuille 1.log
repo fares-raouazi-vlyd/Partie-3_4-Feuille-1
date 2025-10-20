@@ -1,0 +1,4 @@
+﻿  Character.cpp
+  main.cpp
+  Génération de code en cours...
+C:\Users\fraouazi\Documents\GitHub\Partie-3_4-Feuille-1\Partie 3_4 Feuille 1\main.cpp(8): error C4700: variable locale 'c' non initialisée utilisée

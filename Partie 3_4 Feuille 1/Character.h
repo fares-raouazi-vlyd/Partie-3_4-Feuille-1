@@ -6,8 +6,10 @@ struct Character
 	int maxHealth, currentHealth;
 };
 
-void DisplayCharacter(Character* c);
+void Initialize(Character* c, const char* name, int maxHealth);
 
-void HealCharacter(Character* c);
+void DisplayCharacter(const Character* c);
 
-bool IsAlive(Character* c);
+void HealCharacter(Character* c, int heal);
+
+bool IsAlive(const Character* c);

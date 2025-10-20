@@ -1,13 +1,12 @@
 #include "Character.h"
 #include "Inventory.h"
 #include "Item.h"
-
+#include <iostream>
 int main()
 {
-	Character player1 = { "Player 1", 1, 100, 100 };
-	DisplayCharacter(&player1);
-	HealCharacter(&player1);
-	bool alive = IsAlive(&player1);
-
+	Character* c;
+	Initialize(c, "test", 50);
+	DisplayCharacter(c);
+	free(c);
 	return 0;
 }

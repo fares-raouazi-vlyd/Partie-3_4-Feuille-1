@@ -1,7 +1,15 @@
 #pragma once
-
-struct Object
+#include "Item.h"
+struct Inventory
 {
-	const char* name;
-	int valu
+	Item* items;
+	int size;
 };
+
+void Initialize(Inventory* inventory);
+
+void AddItem(Inventory* inventory, Item* item);
+
+bool FindItemByName(Inventory* inventory, const char* name);
+
+void DisplayInventory(Inventory* inventory);
